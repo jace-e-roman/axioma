@@ -8,7 +8,7 @@ authors:
 version: "0.3.0"
 date-released: "2026-12-12"
 license: "MIT"
-repository-code: "https://github.com/z5rcnws7bz-eng/axioma"
+repository-code: "https://github.com/jace-e-roman/axioma"
 keywords:
   - "Boolean networks"
   - "mutual information"

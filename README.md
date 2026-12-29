@@ -96,7 +96,7 @@ See [CITATION.cff](CITATION.cff).
   author = {Roman, Jace E.},
   title  = {Identifiability from Partition Information in Finite Boolean Dynamical Systems},
   year   = {2026},
-  note   = {Version 0.3, \url{https://github.com/z5rcnws7bz-eng/axioma}}
+  note   = {Version 0.3, \url{https://github.com/jace-e-roman/axioma}}
 }
 ```
 
